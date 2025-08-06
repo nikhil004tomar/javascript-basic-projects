@@ -1,0 +1,52 @@
+* { 
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+body {
+    background-color: #77484A;
+}
+h1 {
+    background-color: #894A4A;
+    color: #ffff;
+    height: 5rem;
+    line-height: 5rem;
+}
+.choises {
+    display: flex;
+    height: 200px;
+    justify-content: center;
+    margin-top: 5rem;
+}
+.choise {
+    height: 160px;
+    width: 160px;
+    justify-content: center;display: flex;
+    align-items: center;
+
+}
+.choise:hover {
+    cursor: pointer;
+    border-radius: 50%;
+    opacity: 50%;
+}
+img {
+height: 150px;
+    width: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.scorre-card {
+    display: flex;
+    justify-content: center;
+    color: #ffff;
+    gap: 3rem;
+    font-size: 4rem;
+    margin-top: 2rem;
+}
+.answer {
+    display: inline;
+    gap: 1rem;
+    padding: 1rem;
+    border-radius: 1rem;
+}
